@@ -12,7 +12,7 @@ Freelance AI trainer based in Lumajang, East Java, Indonesia. I score and refine
 
 **Live site:** [dwifikriaditya13.github.io/ai-eval-portfolio](https://dwifikriaditya13.github.io/ai-eval-portfolio/)
 
-Annotation and AI-training project work runs from early 2025 through October 2026 (about 1 year 10 months), with freelance micro-tasks from 2022 and independent rule-based systems since 2021. Self-directed study in computer science, algorithms, and AI/LLM systems since 2021, alongside full-time work. Vocational high school (SMK Teknik Audio Video), graduated 2012.
+Annotation and AI-training project work runs from early 2025 through October 2026 (about 1 year 10 months), with freelance micro-tasks from 2022 and independent rule-based systems since 2021. Computer Engineering graduate (University of Jember) who has focused on self-directed study of AI/LLM systems and modern AI tooling since 2021.
 
 Figures below are copied from specific roles. They are not a combined total.
 
@@ -61,9 +61,15 @@ Figures below are copied from specific roles. They are not a combined total.
 
 Concept-level write-ups of RAG and SFT evaluation, rubric scoring, search relevance, Indonesian verbatim audio, robotics video, hand-action captioning, image evaluation, personalization, and the agent benchmark are on the [live site](https://dwifikriaditya13.github.io/ai-eval-portfolio/#case-studies).
 
+## Education
+
+- **University of Jember** — Bachelor's Degree (S1) in Computer Engineering (2012 – 2016)
+- **Self-Directed Study** — AI/LLM Systems and Modern AI Tooling (2021 – Present)
+  Ongoing self-directed learning in AI/LLM systems, model evaluation, fine-tuning, automation and modern development tools that were not part of earlier university curricula.
+
 ## Certifications
 
-Both completed in July 2026. Copies: [github.com/Dwifikriaditya13/certificates](https://github.com/Dwifikriaditya13/certificates).
+Both completed in July 2026.
 
 - Anthropic Academy — Claude 101
 - Anthropic Academy — AI Capabilities and Limitations
